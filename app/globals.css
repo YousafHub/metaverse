@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Orbitron:wght@400;600;700;800;900&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-orbitron: 'Orbitron', sans-serif;
+    --font-chakra: 'Chakra Petch', sans-serif;
+    --font-rajdhani: 'Rajdhani', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-chakra);
+    background-color: #040407;
+    color: #e2e8f0;
+  }
+}
+
+.font-orbitron {
+  font-family: var(--font-orbitron);
+}
+
+.font-chakra {
+  font-family: var(--font-chakra);
+}
+
+.font-rajdhani {
+  font-family: var(--font-rajdhani);
+}
+
+.font-tech-mono {
+  font-family: var(--font-mono);
+}
+
+/* Metallic concrete distressed METAVEERSE text effect */
+.metaverse-title {
+  font-family: var(--font-orbitron);
+  font-weight: 900;
+  color: #f1f5f9;
+  text-shadow: 
+    0 0 12px rgba(255, 40, 90, 0.95),
+    0 0 30px rgba(255, 0, 60, 0.85),
+    0 0 60px rgba(220, 0, 50, 0.65),
+    0 0 120px rgba(180, 0, 40, 0.45);
+  letter-spacing: -0.015em;
+  background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 35%, #cbd5e1 55%, #94a3b8 75%, #f1f5f9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 25px rgba(255, 0, 60, 0.7));
+}
+
+/* Chamfered cut corner utilities */
+.clip-chamfer-btn {
+  clip-path: polygon(
+    0 0,
+    calc(100% - 10px) 0,
+    100% 10px,
+    100% 100%,
+    10px 100%,
+    0 calc(100% - 10px)
+  );
+}
+
+.clip-dock-hud {
+  clip-path: polygon(
+    20px 0,
+    calc(100% - 20px) 0,
+    100% 20px,
+    100% calc(100% - 20px),
+    calc(100% - 20px) 100%,
+    20px 100%,
+    0 calc(100% - 20px),
+    0 20px
+  );
+}
+
+/* Grid background texture */
+.bg-cyber-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 0, 60, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 0, 60, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-cyber-lines {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 0, 60, 0.03),
+    rgba(255, 0, 60, 0.03) 2px,
+    transparent 2px,
+    transparent 8px
+  );
+}
+
+/* Vertical writing mode for sidebar text */
+.writing-mode-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+/* Glow effects */
+.glow-red {
+  box-shadow: 0 0 20px rgba(255, 0, 60, 0.5), inset 0 0 10px rgba(255, 0, 60, 0.2);
+}
+
+.glow-red-text {
+  text-shadow: 0 0 10px rgba(255, 0, 60, 0.8);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050508;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff003c;
+  border-radius: 3px;
+}
+
+
+/* app/globals.css - Add at the bottom */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
